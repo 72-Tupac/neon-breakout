@@ -1,0 +1,3 @@
+# THE ONE PROMPT
+
+Build a polished neon-style Breakout arcade game that runs in a single self-contained HTML page: an 800×600 canvas with a glowing paddle controlled by mouse, arrow keys, or touch, a glowing ball with a motion trail, five rows of colorful neon bricks, particle explosions when bricks break, three lives, score and level display, three increasingly hard levels, falling power-up capsules (multi-ball, wide paddle, slow ball), WebAudio sound effects with a mute button, start / pause / game-over / win screens, and a dark starfield background — no external assets, no libraries, just one page that opens and plays.

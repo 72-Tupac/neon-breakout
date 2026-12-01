@@ -1,0 +1,1 @@
+{"description":"Neon Breakout — one-prompt mini browser game for the make.fun game bounty","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"neon-breakout","scripts":{"export":"node main.ts --export game.html","start":"node main.ts"},"type":"module","version":"1.0.0"}
