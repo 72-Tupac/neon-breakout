@@ -1,7 +1,11 @@
+[![make.fun · post-x-the-agent-builds-a-game-from-20261201-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/72-Tupac/neon-breakout/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/72-Tupac/neon-breakout/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+
 # Neon Breakout
 
-A mini browser game built from **one prompt**, entered in make.fun's bounty
-"The agent builds a game from one prompt".
+A mini browser game built from **one prompt**, entered in [make.fun's bounty
+"The agent builds a game from one prompt"](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800).
 
 - One prompt (`PROMPT.md`) → one self-contained game: 800×600 canvas,
   glowing paddle (mouse / arrow keys / touch), glowing ball with motion
@@ -28,6 +32,9 @@ https://x.com/he77915kui/status/2127714027929489902
 In make.fun's grading sandbox, `main.ts` copies `POST.json` to `/output`
 and exits (it checks `MAKEFUN_OUTPUT_DIR` first); everywhere else it runs
 the game server as usual.
+
+Play it on make.fun with referral code `aywq584e`:
+https://make.fun/r/aywq584e
 
 ## License
 
